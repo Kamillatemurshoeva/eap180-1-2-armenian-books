@@ -2,6 +2,11 @@
 
 Scraper and structured metadata dataset for the **Armenian books (Հայ գիրք)** collection from the **British Library Endangered Archives Programme**, as part of the **Open Data Armenia** project.
 
+## About
+
+This repository is part of **Open Data Armenia**, an initiative focused on collecting, structuring, and publishing open metadata about Armenian heritage collections around the world.
+
+
 ## Source
 
 - Collection: Armenian books (Հայ գիրք)
